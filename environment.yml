@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  - python=3.11
+  - python=3.12
   - pip
   - python-dotenv
   - requests
@@ -19,30 +19,31 @@ dependencies:
   - chromadb
   - jupyter-dash
   - pyarrow
-  - pip:
-    - beautifulsoup4
-    - plotly
-    - transformers
-    - sentence-transformers
-    - datasets==3.6.0
-    - openai
-    - anthropic
-    - google-generativeai
-    - gradio
-    - gensim
-    - modal
-    - ollama
-    - psutil
-    - setuptools
-    - speedtest-cli
-    - langchain
-    - langchain-core
-    - langchain-text-splitters
-    - langchain-openai
-    - langchain-chroma
-    - langchain-community
-    - feedparser
-    - twilio
-    - pydub
-    - protobuf==3.20.2
-    - wandb
+  - beautifulsoup4
+  - playwright
+  - nest-asyncio
+  - plotly
+  - transformers
+  - sentence-transformers
+  - datasets==3.6.0
+  - openai
+  - anthropic
+  - google-generativeai
+  - gradio
+  - gensim
+  - modal
+  - ollama
+  - psutil
+  - setuptools
+  - speedtest-cli
+  - langchain
+  - langchain-core
+  - langchain-text-splitters
+  - langchain-openai
+  - langchain-chroma
+  - langchain-community
+  - feedparser
+  - twilio
+  - pydub
+  - protobuf==3.20.2
+  - wandb
